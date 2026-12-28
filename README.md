@@ -5,7 +5,7 @@
 for loop
  
 ### 作業
-> 1. 成績指標進階版  
+> 1. hw-scores.ipynb task 1 (iterate 排序過的分數，找到第一個及格分數即結束迴圈)
 > 2. hw-bmi.ipynb  
 > 3. hw-9x9.ipynb  
 
