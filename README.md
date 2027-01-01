@@ -41,4 +41,4 @@ str ~ Your Turn 3-2 no 3
 ### 下回重點
 > 1. str  
 > 2. operators  
-> 3. ie-elif-else
+> 3. if-elif-else
